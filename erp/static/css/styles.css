@@ -1,0 +1,148 @@
+----------------------------------csss--------------------------
+
+
+/* ---------- 1. Common: used on every page ---------- */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #1f2937;
+}
+
+header {
+    background: #1e3a8a;
+    padding: 16px 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between; /* one group on the left, one on the right */
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    padding: 0 24px;
+}
+
+.nav-group {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: white;
+    text-decoration: none;
+}
+
+nav img {
+    width: 20px;
+    height: 20px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    flex: 1; /* fills the empty space, so the footer stays at the bottom */
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 32px 16px;
+}
+
+h1 {
+    margin-top: 0;
+    line-height: 1.2;
+}
+
+footer {
+    background: #f1f5f9;
+    padding: 16px;
+    text-align: center;
+}
+
+
+/* ---------- 2. Cards: used on Home and Contact ---------- */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    padding: 20px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+}
+
+.card h3 {
+    margin: 0 0 8px;
+    color: #1e3a8a;
+}
+
+.card p {
+    margin: 0;
+}
+
+
+/* ---------- 3. Home page ---------- */
+
+.hero {
+    margin-bottom: 40px;
+    padding: 64px 24px;
+    background: #dbeafe;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    max-width: 640px;
+    margin: 0 auto 24px;
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background: #1e3a8a;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #172554;
+}
+
+
+/* ---------- 4. Contact page ---------- */
+
+.page-title {
+    margin-bottom: 32px;
+    padding-left: 16px;
+    border-left: 5px solid #1e3a8a;
+}
+
+.page-title h1 {
+    margin-bottom: 8px;
+}
+
+.page-title p {
+    margin: 0;
+}
